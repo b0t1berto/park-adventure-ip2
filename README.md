@@ -84,33 +84,6 @@ O sistema persiste os dados localmente e carrega automaticamente as atrações e
 
 ---
 
-## ✅ Requisitos Funcionais
-
-| ID | Requisito |
-|----|-----------|
-| REQ01 | Cadastrar atrações (nome, capacidade simultânea máxima, altura mínima em cm, idade mínima) |
-| REQ02 | Implementar herança para tipos de atração: Radical, Aquática e Infantil |
-| REQ03 | Vincular operadores responsáveis a cada atração |
-| REQ04 | Cadastrar visitantes (nome, data de nascimento, altura em cm) |
-| REQ05 | Emitir ingresso para um visitante, com tipo (Diária ou Passe Anual) e data de validade |
-| REQ06 | Consultar quantidade de ingressos emitidos para uma determinada data |
-| REQ07 | Consultar feriados nacionais do ano vigente via API pública **BrasilAPI** |
-| REQ08 | Aplicar acréscimo percentual configurável no preço do ingresso Diária em feriados |
-| REQ09 | Exibir aviso visual na emissão de ingresso quando a data for feriado |
-| REQ10 | Registrar acesso de visitante a atração (fila virtual), vinculando ingresso e atração |
-| REQ11 | Consultar ocupação atual (tempo real) de uma atração, comparando com capacidade máxima |
-| REQ12 | Liberar vaga na atração quando o visitante finaliza o uso |
-| REQ13 | Relatório de atrações mais acessadas por período, exportável em CSV |
-| REQ14 | Relatório de receita de ingressos por mês, destacando dias de feriado |
-| REQ15 | Listar operadores escalados para os próximos feriados nacionais (via API) |
-| REQ16 | Bloquear acesso a atração Radical quando altura do visitante for inferior ao mínimo |
-| REQ17 | Impedir acesso quando a idade do visitante for inferior à idade mínima da atração |
-| REQ18 | Não permitir registro de acesso a atração já em capacidade máxima simultânea |
-| REQ19 | Bloquear emissão de ingresso Diária além da capacidade total diária do parque |
-| REQ20 | Validar que o ingresso esteja dentro da validade antes de autorizar acesso |
-| REQ21 | Garantir que toda atração tenha ao menos um operador responsável antes de ser aberta |
-
----
 ## 🛠️ Tecnologias e Bibliotecas
 
 - **Java 21**
